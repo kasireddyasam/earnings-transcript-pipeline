@@ -1,0 +1,21 @@
+# Jigar-editable keyword list. When he sends his keywords, edit here.
+# Bump vocabulary_version when terms change so old/new extractions
+# are comparable.
+vocabulary_version: v1
+keywords:
+  - eps
+  - earnings per share
+  - margin
+  - margin improvement
+  - margin expansion
+  - margin pressure
+  - operating leverage
+  - guidance
+  - order book
+  - demand
+  - capex
+  - capacity
+  - utilization
+  - yoy
+  - qoq
+  - revenue

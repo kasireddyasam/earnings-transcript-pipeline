@@ -1,0 +1,4 @@
+# Companies to scrape — exact names as listed on BSE.
+# One company for Phase 1 (Jigar's directive). Add lines to scale.
+companies:
+  - Zen Technologies
